@@ -31940,22 +31940,10 @@
     "operator": "ussr"
   },
   "T-34-85": {
-    "nation": "unknown",
-    "nations": [
-      "USSR",
-      "China"
-    ],
+    "nation": "China",
     "type": "tank",
-    "id": "cn_type_58",
-    "ids": [
-      "cn_type_58",
-      "ussr_t_34_85_d_5t",
-      "ussr_t_34_85_zis_53"
-    ],
-    "operators": [
-      "china",
-      "ussr"
-    ]
+    "id": "cn_t_34_85_tpo_50",
+    "operator": "china"
   },
   "T-34-85 \"Partigiano\"": {
     "nation": "USSR",
