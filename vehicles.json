@@ -54456,6 +54456,12 @@
     "id": "etndard_4m",
     "operator": "france"
   },
+  "エランド 90 Mk.7": {
+    "nation": "Great Britain",
+    "type": "tank",
+    "id": "uk_eland_90_mk_7",
+    "operator": "south_africa"
+  },
   "エレファント": {
     "nation": "Germany",
     "type": "tank",
@@ -54528,6 +54534,12 @@
     "id": "ussr_object_248",
     "operator": "ussr"
   },
+  "オブイェークト 279": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_object_279",
+    "operator": "ussr"
+  },
   "オブイェークト 292": {
     "nation": "USSR",
     "type": "tank",
@@ -54582,7 +54594,7 @@
     "id": "ussr_object_775",
     "operator": "ussr"
   },
-  "オプティメリング": {
+  "オプティメーリング": {
     "nation": "Great Britain",
     "type": "tank",
     "id": "uk_olifant_optimering",
@@ -56664,6 +56676,12 @@
     "type": "tank",
     "id": "germ_sturmpanzer_IV_brummbar",
     "operator": "germany"
+  },
+  "ブレダ 501": {
+    "nation": "Italy",
+    "type": "tank",
+    "id": "it_semovente_breda_501",
+    "operator": "italy_kingdom"
   },
   "ブレダ 88 (P.XI)": {
     "nation": "Italy",
