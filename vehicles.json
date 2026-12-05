@@ -7050,6 +7050,12 @@
     "id": "it_c1_ariete_pso",
     "operator": "italy"
   },
+  "C1 Hitfact Mk.2": {
+    "nation": "Italy",
+    "type": "tank",
+    "id": "it_c1_ariete_hitfact_mk2",
+    "operator": "italy"
+  },
   "C13": {
     "nation": "Italy",
     "type": "tank",
@@ -10069,6 +10075,18 @@
     "id": "f_2a_adtw",
     "operator": "japan"
   },
+  "F-35A": {
+    "nation": "USA",
+    "type": "plane",
+    "id": "f_35a",
+    "operator": "usa_modern"
+  },
+  "F-35I": {
+    "nation": "Israel",
+    "type": "plane",
+    "id": "f_35i_adir",
+    "operator": "israel"
+  },
   "F-4C": {
     "nation": "USA",
     "type": "plane",
@@ -12663,6 +12681,12 @@
     "id": "h8k3",
     "operator": "japan"
   },
+  "HIMAG": {
+    "nation": "USA",
+    "type": "tank",
+    "id": "us_himag",
+    "operator": "usa_modern"
+  },
   "HK6": {
     "nation": "Japan",
     "type": "plane",
@@ -15104,6 +15128,12 @@
     "id": "j_11b",
     "operator": "china"
   },
+  "J-15": {
+    "nation": "China",
+    "type": "plane",
+    "id": "j_15",
+    "operator": "china"
+  },
   "J-15T": {
     "nation": "China",
     "type": "plane",
@@ -15127,6 +15157,12 @@
     "type": "plane",
     "id": "j_22m1a",
     "operator": "serbia"
+  },
+  "J-35": {
+    "nation": "China",
+    "type": "plane",
+    "id": "j_35",
+    "operator": "china"
   },
   "J-4": {
     "nation": "China",
@@ -18684,6 +18720,12 @@
     "id": "germ_leopard_a1a1_120",
     "operator": "germany_modern"
   },
+  "Leopard A3A1": {
+    "nation": "Germany",
+    "type": "tank",
+    "id": "germ_leopard_1a3",
+    "operator": "germany_modern"
+  },
   "Leopard C2A1": {
     "nation": "Germany",
     "type": "tank",
@@ -19266,6 +19308,12 @@
     "type": "zsu",
     "id": "uk_adats_m113a3",
     "operator": "canada_modern"
+  },
+  "M1134": {
+    "nation": "USA",
+    "type": "tank",
+    "id": "us_m1134",
+    "operator": "usa_modern"
   },
   "M113A1 (TOW)": {
     "nation": "Italy",
@@ -21701,6 +21749,12 @@
       "britain"
     ]
   },
+  "MR-VP": {
+    "nation": "Sweden",
+    "type": "tank",
+    "id": "sw_aero_mr_vp",
+    "operator": "finland"
+  },
   "MS.405": {
     "nation": "France",
     "type": "plane",
@@ -23343,6 +23397,18 @@
     "id": "n1k1_kyuofu",
     "operator": "japan"
   },
+  "NKL-26": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_aero_nkl_26",
+    "operator": "ussr"
+  },
+  "NKL-26-42": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_aero_nkl_26_42",
+    "operator": "ussr"
+  },
   "NM6-2": {
     "nation": "Japan",
     "type": "plane",
@@ -24273,6 +24339,12 @@
     "nation": "USA",
     "type": "plane",
     "id": "p-26b_35",
+    "operator": "usa"
+  },
+  "P-35A": {
+    "nation": "USA",
+    "type": "plane",
+    "id": "p_35a",
     "operator": "usa"
   },
   "P-36A": {
@@ -29052,11 +29124,7 @@
     "operator": "france"
   },
   "SPAD S.XIII": {
-    "nation": "unknown",
-    "nations": [
-      "Great Britain",
-      "France"
-    ],
+    "nation": "Great Britain",
     "type": "plane",
     "id": "spad_13",
     "ids": [
@@ -31248,6 +31316,12 @@
     "nation": "USSR",
     "type": "plane",
     "id": "su_34",
+    "operator": "russia"
+  },
+  "Su-35S": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "su_35s",
     "operator": "russia"
   },
   "Su-39": {
@@ -34900,6 +34974,12 @@
     "id": "fr_vbci2_mct30",
     "operator": "france"
   },
+  "VBCI/T40": {
+    "nation": "France",
+    "type": "tank",
+    "id": "fr_vbci_philoctetes",
+    "operator": "france"
+  },
   "VCAC": {
     "nation": "France",
     "type": "tank",
@@ -35091,6 +35171,12 @@
     "type": "plane",
     "id": "pyorremyrsky",
     "operator": "finland"
+  },
+  "VN20": {
+    "nation": "China",
+    "type": "tank",
+    "id": "cn_vn_20",
+    "operator": "china"
   },
   "VRCC": {
     "nation": "Italy",
@@ -38779,6 +38865,18 @@
     ],
     "operator": "ussr"
   },
+  "НКЛ-26": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_aero_nkl_26",
+    "operator": "ussr"
+  },
+  "НКЛ-26-42": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_aero_nkl_26_42",
+    "operator": "ussr"
+  },
   "Об'єкт 120": {
     "nation": "USSR",
     "type": "tank",
@@ -39297,6 +39395,12 @@
     "nation": "USSR",
     "type": "plane",
     "id": "su_34",
+    "operator": "russia"
+  },
+  "Су-35С": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "su_35s",
     "operator": "russia"
   },
   "Су-39": {
@@ -46676,6 +46780,26 @@
     "id": "fa_18c_finland",
     "operator": "finland"
   },
+  "▄F-35A": {
+    "nation": "unknown",
+    "nations": [
+      "Great Britain",
+      "Italy",
+      "Sweden"
+    ],
+    "type": "plane",
+    "id": "f_35a_finland",
+    "ids": [
+      "f_35a_finland",
+      "f_35a_italy",
+      "f_35a_raaf"
+    ],
+    "operators": [
+      "finland",
+      "italy",
+      "australia"
+    ]
+  },
   "▄F-4E (AUP)": {
     "nation": "Israel",
     "type": "plane",
@@ -47588,6 +47712,18 @@
     "id": "mig_21_bis_finland",
     "operator": "finland"
   },
+  "▄MiG-29K": {
+    "nation": "Great Britain",
+    "type": "plane",
+    "id": "mig_29k_india",
+    "operator": "india"
+  },
+  "▄MiG-29M2": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "mig_29m2_egypt",
+    "operator": "egypt"
+  },
   "▄MiG-29N": {
     "nation": "Japan",
     "type": "plane",
@@ -47595,10 +47731,21 @@
     "operator": "malaysia"
   },
   "▄Mirage 2000": {
-    "nation": "Israel",
+    "nation": "unknown",
+    "nations": [
+      "France",
+      "Israel"
+    ],
     "type": "plane",
     "id": "mirage_2000_5eg_mk2_greece",
-    "operator": "greece_modern"
+    "ids": [
+      "mirage_2000_5eg_mk2_greece",
+      "mirage_2000_9ead_uae"
+    ],
+    "operators": [
+      "greece_modern",
+      "uae"
+    ]
   },
   "▄Mirage 5BA": {
     "nation": "France",
@@ -47826,6 +47973,12 @@
     "id": "it_pzh_2000",
     "operator": "italy"
   },
+  "▄R-38": {
+    "nation": "France",
+    "type": "plane",
+    "id": "r_38_belgium",
+    "operator": "belgium"
+  },
   "▄Rafale EG": {
     "nation": "Israel",
     "type": "plane",
@@ -48029,6 +48182,12 @@
     "type": "tank",
     "id": "it_stug_III_ausf_G",
     "operator": "italy_kingdom"
+  },
+  "▄Su-22M4": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "su_22m4_iriaf",
+    "operator": "iran"
   },
   "▄Su-30MK": {
     "nation": "USSR",
@@ -49614,6 +49773,12 @@
     "id": "f-104j",
     "operator": "japan"
   },
+  "▅F-35A": {
+    "nation": "Japan",
+    "type": "plane",
+    "id": "f_35a_japan",
+    "operator": "japan"
+  },
   "▅F-4EJ": {
     "nation": "Japan",
     "type": "plane",
@@ -50017,6 +50182,12 @@
     "id": "f-104g",
     "operator": "germany_modern"
   },
+  "◄F-35A": {
+    "nation": "Germany",
+    "type": "plane",
+    "id": "f_35a_germany",
+    "operator": "germany_modern"
+  },
   "◄F-4F": {
     "nation": "Germany",
     "type": "plane",
@@ -50069,6 +50240,12 @@
     "nation": "Germany",
     "type": "plane",
     "id": "f-4f_kws_lv",
+    "operator": "germany_modern"
+  },
+  "◄F-4F KWS WTD61": {
+    "nation": "Germany",
+    "type": "plane",
+    "id": "f_4f_kws_lv_wtd61",
     "operator": "germany_modern"
   },
   "◄F-4F wczesny": {
@@ -51877,6 +52054,12 @@
     "nation": "France",
     "type": "plane",
     "id": "f_16am_block_20_mlu_netherlands",
+    "operator": "netherlands"
+  },
+  "◘F-35A": {
+    "nation": "France",
+    "type": "plane",
+    "id": "f_35a_netherlands",
     "operator": "netherlands"
   },
   "◘Firefly F Mk.IV": {
