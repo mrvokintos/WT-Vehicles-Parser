@@ -21713,6 +21713,12 @@
     "id": "jp_type_75_mlrs",
     "operator": "japan"
   },
+  "MMPM": {
+    "nation": "Japan",
+    "type": "tank",
+    "id": "jp_mmpm",
+    "operator": "japan"
+  },
   "MQ-1": {
     "nation": "unknown",
     "nations": [
@@ -32621,6 +32627,12 @@
     "id": "ussr_t_80b",
     "operator": "ussr"
   },
+  "T-80BV-RM": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_t_80bv_rm",
+    "operator": "russia"
+  },
   "T-80BVM": {
     "nation": "USSR",
     "type": "tank",
@@ -39827,6 +39839,12 @@
     "type": "tank",
     "id": "ussr_t_80b",
     "operator": "ussr"
+  },
+  "Т-80БВ-РМ": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_t_80bv_rm",
+    "operator": "russia"
   },
   "Т-80БВМ": {
     "nation": "USSR",
