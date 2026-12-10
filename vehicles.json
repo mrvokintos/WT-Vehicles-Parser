@@ -52372,6 +52372,12 @@
     "id": "b_33_indonesia",
     "operator": "indonesia"
   },
+  "◥F-16BM": {
+    "nation": "Japan",
+    "type": "plane",
+    "id": "f_16bm_indonesia",
+    "operator": "indonesia"
+  },
   "◥Hawk 209": {
     "nation": "Japan",
     "type": "plane",
