@@ -7056,6 +7056,12 @@
     "id": "it_c1_ariete_hitfact_mk2",
     "operator": "italy"
   },
+  "C1 히트팩트 Mk.2": {
+    "nation": "Italy",
+    "type": "tank",
+    "id": "it_c1_ariete_hitfact_mk2",
+    "operator": "italy"
+  },
   "C13": {
     "nation": "Italy",
     "type": "tank",
@@ -21761,6 +21767,12 @@
     "id": "sw_aero_mr_vp",
     "operator": "finland"
   },
+  "MR-WP": {
+    "nation": "Sweden",
+    "type": "tank",
+    "id": "sw_aero_mr_vp",
+    "operator": "finland"
+  },
   "MS.405": {
     "nation": "France",
     "type": "plane",
@@ -23410,6 +23422,18 @@
     "operator": "ussr"
   },
   "NKL-26-42": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_aero_nkl_26_42",
+    "operator": "ussr"
+  },
+  "NKŁ-26": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_aero_nkl_26",
+    "operator": "ussr"
+  },
+  "NKŁ-26-42": {
     "nation": "USSR",
     "type": "tank",
     "id": "ussr_aero_nkl_26_42",
@@ -32639,6 +32663,12 @@
     "id": "ussr_t_80bvm",
     "operator": "russia"
   },
+  "T-80BW-RM": {
+    "nation": "USSR",
+    "type": "tank",
+    "id": "ussr_t_80bv_rm",
+    "operator": "russia"
+  },
   "T-80BWM": {
     "nation": "USSR",
     "type": "tank",
@@ -34980,10 +35010,22 @@
     "id": "fr_vbci",
     "operator": "france"
   },
+  "VBCI T40": {
+    "nation": "France",
+    "type": "tank",
+    "id": "fr_vbci_philoctetes",
+    "operator": "france"
+  },
   "VBCI-2 (MCT30)": {
     "nation": "France",
     "type": "tank",
     "id": "fr_vbci2_mct30",
+    "operator": "france"
+  },
+  "VBCI-2 (T40)": {
+    "nation": "France",
+    "type": "tank",
+    "id": "fr_vbci_philoctetes",
     "operator": "france"
   },
   "VBCI/T40": {
@@ -42832,6 +42874,12 @@
     "id": "cn_t_34_85_d_5t",
     "operator": "china"
   },
+  "␗T-34-85/TPO-50": {
+    "nation": "China",
+    "type": "tank",
+    "id": "cn_t_34_85_tpo_50",
+    "operator": "china"
+  },
   "␗T-62 (N545)": {
     "nation": "China",
     "type": "tank",
@@ -48766,10 +48814,21 @@
     "operator": "britain"
   },
   "▄ミラージュ 2000": {
-    "nation": "Israel",
+    "nation": "unknown",
+    "nations": [
+      "France",
+      "Israel"
+    ],
     "type": "plane",
     "id": "mirage_2000_5eg_mk2_greece",
-    "operator": "greece_modern"
+    "ids": [
+      "mirage_2000_5eg_mk2_greece",
+      "mirage_2000_9ead_uae"
+    ],
+    "operators": [
+      "greece_modern",
+      "uae"
+    ]
   },
   "▄ミラージュ 5BA": {
     "nation": "France",
@@ -49084,6 +49143,12 @@
     "id": "mig_29_9_12_sniper",
     "operator": "romania"
   },
+  "▄米格-29K": {
+    "nation": "Great Britain",
+    "type": "plane",
+    "id": "mig_29k_india",
+    "operator": "india"
+  },
   "▄米格-29N": {
     "nation": "Japan",
     "type": "plane",
@@ -49095,6 +49160,12 @@
     "type": "tank",
     "id": "uk_centurion_shot_kal_d",
     "operator": "israel"
+  },
+  "▄苏-22M4": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "su_22m4_iriaf",
+    "operator": "iran"
   },
   "▄苏-30MK": {
     "nation": "USSR",
@@ -49360,10 +49431,21 @@
     "operator": "britain"
   },
   "▄미라주 2000": {
-    "nation": "Israel",
+    "nation": "unknown",
+    "nations": [
+      "France",
+      "Israel"
+    ],
     "type": "plane",
     "id": "mirage_2000_5eg_mk2_greece",
-    "operator": "greece_modern"
+    "ids": [
+      "mirage_2000_5eg_mk2_greece",
+      "mirage_2000_9ead_uae"
+    ],
+    "operators": [
+      "greece_modern",
+      "uae"
+    ]
   },
   "▄미라주 5BA": {
     "nation": "France",
@@ -50258,6 +50340,12 @@
     "nation": "Germany",
     "type": "plane",
     "id": "f-4f_kws_lv",
+    "operator": "germany_modern"
+  },
+  "◄F-4F KWS (WTD61)": {
+    "nation": "Germany",
+    "type": "plane",
+    "id": "f_4f_kws_lv_wtd61",
     "operator": "germany_modern"
   },
   "◄F-4F KWS WTD61": {
@@ -54663,12 +54751,6 @@
     "id": "etndard_4m",
     "operator": "france"
   },
-  "エランド 90 Mk.7": {
-    "nation": "Great Britain",
-    "type": "tank",
-    "id": "uk_eland_90_mk_7",
-    "operator": "south_africa"
-  },
   "エレファント": {
     "nation": "Germany",
     "type": "tank",
@@ -54741,12 +54823,6 @@
     "id": "ussr_object_248",
     "operator": "ussr"
   },
-  "オブイェークト 279": {
-    "nation": "USSR",
-    "type": "tank",
-    "id": "ussr_object_279",
-    "operator": "ussr"
-  },
   "オブイェークト 292": {
     "nation": "USSR",
     "type": "tank",
@@ -54801,7 +54877,7 @@
     "id": "ussr_object_775",
     "operator": "ussr"
   },
-  "オプティメーリング": {
+  "オプティメリング": {
     "nation": "Great Britain",
     "type": "tank",
     "id": "uk_olifant_optimering",
@@ -56884,12 +56960,6 @@
     "id": "germ_sturmpanzer_IV_brummbar",
     "operator": "germany"
   },
-  "ブレダ 501": {
-    "nation": "Italy",
-    "type": "tank",
-    "id": "it_semovente_breda_501",
-    "operator": "italy_kingdom"
-  },
   "ブレダ 88 (P.XI)": {
     "nation": "Italy",
     "type": "plane",
@@ -57838,6 +57908,12 @@
     "nation": "Germany",
     "type": "tank",
     "id": "germ_leopard_I_a1",
+    "operator": "germany_modern"
+  },
+  "レオパルト A3A1": {
+    "nation": "Germany",
+    "type": "tank",
+    "id": "germ_leopard_1a3",
     "operator": "germany_modern"
   },
   "レオパルト I": {
@@ -59593,6 +59669,12 @@
     "id": "it_c1_ariete_pso",
     "operator": "italy"
   },
+  "公羊(HITFACT Mk.II)": {
+    "nation": "Italy",
+    "type": "tank",
+    "id": "it_c1_ariete_hitfact_mk2",
+    "operator": "italy"
+  },
   "公羊/3.7 英寸防空炮": {
     "nation": "Great Britain",
     "type": "tank",
@@ -61123,6 +61205,12 @@
     "id": "mirage_2000_5f",
     "operator": "france"
   },
+  "幻影 2000-9EAD": {
+    "nation": "France",
+    "type": "plane",
+    "id": "mirage_2000_9ead_uae",
+    "operator": "uae"
+  },
   "幻影 2000C": {
     "nation": "France",
     "type": "plane",
@@ -62431,6 +62519,12 @@
     "id": "j_11b",
     "operator": "china"
   },
+  "歼-15": {
+    "nation": "China",
+    "type": "plane",
+    "id": "j_15",
+    "operator": "china"
+  },
   "歼-15T": {
     "nation": "China",
     "type": "plane",
@@ -62441,6 +62535,12 @@
     "nation": "China",
     "type": "plane",
     "id": "j_16",
+    "operator": "china"
+  },
+  "歼-35": {
+    "nation": "China",
+    "type": "plane",
+    "id": "j_35",
     "operator": "china"
   },
   "歼-5": {
@@ -64164,6 +64264,12 @@
     "id": "mig_29m_9_15",
     "operator": "russia"
   },
+  "米格-29M2": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "mig_29m2_egypt",
+    "operator": "egypt"
+  },
   "米格-29SMT": {
     "nation": "USSR",
     "type": "plane",
@@ -64758,6 +64864,12 @@
     "nation": "USSR",
     "type": "plane",
     "id": "su_34",
+    "operator": "russia"
+  },
+  "苏-35S": {
+    "nation": "USSR",
+    "type": "plane",
+    "id": "su_35s",
     "operator": "russia"
   },
   "苏-39": {
@@ -65871,6 +65983,12 @@
     "nation": "Germany",
     "type": "tank",
     "id": "germ_leopard_I_a1",
+    "operator": "germany_modern"
+  },
+  "豹 A3A1": {
+    "nation": "Germany",
+    "type": "tank",
+    "id": "germ_leopard_1a3",
     "operator": "germany_modern"
   },
   "豹 C2A1": {
@@ -68196,6 +68314,12 @@
     "nation": "Germany",
     "type": "tank",
     "id": "germ_leopard_I_a1",
+    "operator": "germany_modern"
+  },
+  "레오파르트 A3A1": {
+    "nation": "Germany",
+    "type": "tank",
+    "id": "germ_leopard_1a3",
     "operator": "germany_modern"
   },
   "레오파르트 I": {
