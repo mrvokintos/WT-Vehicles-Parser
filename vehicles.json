@@ -23667,6 +23667,12 @@
     "id": "oh_58d",
     "operator": "usa_modern"
   },
+  "OMÇAF": {
+    "nation": "Japan",
+    "type": "tank",
+    "id": "jp_mmpm",
+    "operator": "japan"
+  },
   "OS2U": {
     "nation": "USA",
     "type": "plane",
@@ -29154,7 +29160,11 @@
     "operator": "france"
   },
   "SPAD S.XIII": {
-    "nation": "Great Britain",
+    "nation": "unknown",
+    "nations": [
+      "Great Britain",
+      "France"
+    ],
     "type": "plane",
     "id": "spad_13",
     "ids": [
@@ -35983,6 +35993,12 @@
     "nation": "USA",
     "type": "heli",
     "id": "yah_64",
+    "operator": "usa_modern"
+  },
+  "YHMKA": {
+    "nation": "USA",
+    "type": "tank",
+    "id": "us_himag",
     "operator": "usa_modern"
   },
   "YP-38": {
