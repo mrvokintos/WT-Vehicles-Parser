@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "game_version": "2.63.0.12",
+  "game_version": "2.63.0.15",
   "count": 11025,
   "sha256": "63701c6fe83b12df21aa4388d18378049023d060d8ed12e8d566583b06920f8d",
-  "generated": 1797431142,
+  "generated": 1797501219,
   "file": "vehicles.json",
   "names": {
     "count": 3469,
