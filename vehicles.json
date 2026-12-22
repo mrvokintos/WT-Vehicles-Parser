@@ -35242,6 +35242,12 @@
     "id": "cn_vn_20",
     "operator": "china"
   },
+  "VN20 (TP)": {
+    "nation": "China",
+    "type": "tank",
+    "id": "cn_vn_20",
+    "operator": "china"
+  },
   "VRCC": {
     "nation": "Italy",
     "type": "tank",
