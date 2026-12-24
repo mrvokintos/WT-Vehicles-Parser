@@ -53207,6 +53207,35 @@
       "republic_china"
     ]
   },
+  "☢F-16C": {
+    "nation": "unknown",
+    "nations": [
+      "USA",
+      "Germany",
+      "Great Britain",
+      "Italy",
+      "France",
+      "Sweden"
+    ],
+    "type": "plane",
+    "id": "f_16c_block_50_britain_killstreak",
+    "ids": [
+      "f_16c_block_50_britain_killstreak",
+      "f_16c_block_50_france_killstreak",
+      "f_16c_block_50_germany_killstreak",
+      "f_16c_block_50_italy_killstreak",
+      "f_16c_block_50_killstreak",
+      "f_16c_block_50_sweden_killstreak"
+    ],
+    "operators": [
+      "britain",
+      "france",
+      "germany_modern",
+      "italy",
+      "usa_modern",
+      "sweden"
+    ]
+  },
   "☢F-16D": {
     "nation": "Israel",
     "type": "plane",
