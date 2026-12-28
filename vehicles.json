@@ -35020,6 +35020,12 @@
     "id": "fr_vbci",
     "operator": "france"
   },
+  "VBCI Mk.II (T40)": {
+    "nation": "France",
+    "type": "tank",
+    "id": "fr_vbci_philoctetes",
+    "operator": "france"
+  },
   "VBCI T40": {
     "nation": "France",
     "type": "tank",
@@ -49183,7 +49189,7 @@
     "id": "uk_centurion_shot_kal_d",
     "operator": "israel"
   },
-  "▄苏-22M4": {
+  "▄苏-22M4 (伊朗)": {
     "nation": "USSR",
     "type": "plane",
     "id": "su_22m4_iriaf",

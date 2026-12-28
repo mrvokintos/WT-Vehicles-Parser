@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "game_version": "2.63.0.47",
-  "count": 11027,
-  "sha256": "7515dc86cf63dd090954a7f4046fe2eca6ef2a947d293a19d110de32cb94226f",
-  "generated": 1798194998,
+  "game_version": "2.63.0.48",
+  "count": 11028,
+  "sha256": "8675ea4dec9d89b29e1829c997151eb9e5ab9af0f852a2eb3cc0dfde3c0caae5",
+  "generated": 1798457638,
   "file": "vehicles.json",
   "names": {
     "count": 3475,
-    "sha256": "7eb3797a1fd57a22cf7b7034fca8c67a72a1c85382ee9a9935ddce7973644cb2",
+    "sha256": "0d529ea411e5da20203ee0102575ad184a34694187a4d92bed6b47dbd3cc07f9",
     "file": "names.json"
   }
 }
